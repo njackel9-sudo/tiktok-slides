@@ -1,0 +1,37 @@
+name: TikTok-Entwuerfe nachladen
+
+on:
+  schedule:
+    # stuendlich ca. 7-22 Uhr deutscher Zeit (UTC-Zeiten)
+    - cron: "23 6-21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiktok-upload
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Queue hochladen
+        env:
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: node automation/upload.mjs
+      - name: Status speichern
+        run: |
+          git config user.name "tiktok-upload-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add automation/status.json automation/token.enc 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Upload-Status aktualisiert [skip ci]"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

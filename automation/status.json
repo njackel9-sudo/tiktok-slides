@@ -1,0 +1,76 @@
+{
+ "34er_01a_etikettendrucker_kommentar": {
+  "status": "uploaded",
+  "publish_id": null,
+  "uploaded_at": null
+ },
+ "34er_02a_stressball_preis": {
+  "status": "uploaded",
+  "publish_id": null,
+  "uploaded_at": null
+ },
+ "34er_03a_handwaermer_bus": {
+  "status": "uploaded",
+  "publish_id": null,
+  "uploaded_at": null
+ },
+ "34er_01b_etikettendrucker_zuweit": {
+  "status": "uploaded",
+  "publish_id": null,
+  "uploaded_at": null
+ },
+ "34er_02b_stressball_postfach": {
+  "status": "uploaded",
+  "publish_id": null,
+  "uploaded_at": null
+ },
+ "34er_03b_handwaermer_freundin": {
+  "status": "uploaded",
+  "publish_id": null,
+  "uploaded_at": null
+ },
+ "34er_04a_mamaherz_geschwisterchat": {
+  "status": "uploaded",
+  "publish_id": null,
+  "uploaded_at": null
+ },
+ "34er_05a_nackenkissen_schlafpositionen": {
+  "status": "uploaded",
+  "publish_id": null,
+  "uploaded_at": null
+ },
+ "34er_06a_mikrofaser_falsch": {
+  "status": "uploaded",
+  "publish_id": null,
+  "uploaded_at": null
+ },
+ "34er_07a_elusa_komplimente": {
+  "status": "uploaded",
+  "publish_id": null,
+  "uploaded_at": null
+ },
+ "34er_08a_handschuhe_ticket": {
+  "status": "uploaded",
+  "publish_id": null,
+  "uploaded_at": null
+ },
+ "34er_09a_wallet_taschencheck": {
+  "status": "uploaded",
+  "publish_id": "p_inbox_url~v2.7714434106653722646",
+  "uploaded_at": "2026-12-01T20:25:11.926133+00:00"
+ },
+ "34er_04b_mamaherz_hottake": {
+  "status": "uploaded",
+  "publish_id": null,
+  "uploaded_at": null
+ },
+ "34er_05b_nackenkissen_kissenklau": {
+  "status": "uploaded",
+  "publish_id": null,
+  "uploaded_at": null
+ },
+ "34er_06b_mikrofaser_papa": {
+  "status": "check",
+  "note": "Upload 1.12. abgebrochen, Nils fragen"
+ }
+}
