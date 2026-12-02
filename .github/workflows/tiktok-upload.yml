@@ -1,9 +1,7 @@
 name: TikTok-Entwuerfe nachladen
 
 on:
-  schedule:
-    # stuendlich ca. 7-22 Uhr deutscher Zeit (UTC-Zeiten)
-    - cron: "23 6-21 * * *"
+  # Zeitplan abgeschaltet (02.12.): Nils laedt wieder ueber den PC hoch. Nur noch manuell startbar.
   workflow_dispatch:
 
 permissions:
